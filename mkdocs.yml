@@ -4,7 +4,7 @@ site_url: https://alexandrbaranov7.github.io/ranklens/
 repo_url: https://github.com/AlexandrBaranov7/ranklens
 repo_name: AlexandrBaranov7/ranklens
 edit_uri: edit/main/docs/
-copyright: MIT
+copyright: MITNC-1.0
 
 theme:
   name: material
