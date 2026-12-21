@@ -7,7 +7,7 @@ name = "ranklens"
 version = "0.2.0"
 description = "Offline evaluation, statistical comparison and explanation of ranking quality"
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 license-files = ["LICENSE"]
 authors = [{ name = "AlexandrBaranov7" }]
 requires-python = ">=3.11"

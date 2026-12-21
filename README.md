@@ -8,6 +8,7 @@
 [![CI](https://github.com/AlexandrBaranov7/ranklens/actions/workflows/ci.yml/badge.svg)](https://github.com/AlexandrBaranov7/ranklens/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/ranklens)](https://pypi.org/project/ranklens/)
 [![Документация](https://img.shields.io/badge/docs-ranklens-00958c)](https://alexandrbaranov7.github.io/ranklens/)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/AlexandrBaranov7/ranklens/blob/main/LICENSE)
 
 Модель поменяли — стало ли лучше, **где** и **почему**? ranklens отвечает на это из
 таблиц pandas одной строкой: разница с интервалом, p- и q-value, минимальный заметный
@@ -219,4 +220,4 @@ poetry run pytest
 
 ## Лицензия
 
-MIT
+[MITNC-1.0](https://github.com/AlexandrBaranov7/ranklens/blob/main/LICENSE) (MIT + No Claude — [the-shop/mitnc](https://github.com/the-shop/mitnc))
